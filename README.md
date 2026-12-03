@@ -19,9 +19,14 @@ Todo funciona en el navegador: no se guarda ni se envía ningún dato a ningún 
 
 ## Notas
 
-- El video se graba en el navegador y sale sin música: cada persona agrega la suya al subirlo a Instagram o TikTok.
+- La animación tiene sonido (música base y efectos), y el video descargado ya lo incluye. Hay un botón para silenciarlo en la pantalla.
 - En Chrome y Safari recientes el video sale en MP4; en otros navegadores puede salir en WebM.
 - Si la descarga no funciona en algún celular, se puede mantener presionada la tarjeta y elegir "Guardar imagen".
+
+## Créditos de audio
+
+- Música: "Ultraviolet - Trance Dance Electronic", de Eddy J (CC BY 3.0): https://www.jamendo.com/track/1208876
+- Efectos: Freesound y biblioteca libre de HyperFrames.
 
 ---
 
